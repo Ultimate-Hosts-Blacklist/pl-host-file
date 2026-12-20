@@ -1,17 +1,17 @@
 {
-    "currently_under_test": false,
+    "currently_under_test": true,
     "days_until_next_test": 2,
     "end_datetime": "2026-12-19T15:41:05.141321",
     "end_epoch": 1797694865.141321,
     "name": "pl-host-file",
-    "previous_end_datetime": "2026-12-18T16:19:06.667473",
-    "previous_end_epoch": 1797610746.667473,
-    "previous_start_datetime": "2026-12-18T16:01:11.879410",
-    "previous_start_epoch": 1797609671.87941,
+    "previous_end_datetime": "2026-12-19T15:41:05.141321",
+    "previous_end_epoch": 1797694865.141321,
+    "previous_start_datetime": "2026-12-19T15:18:01.593070",
+    "previous_start_epoch": 1797693481.59307,
     "pyfunceble": {
         "config": {}
     },
     "raw_link": "https://raw.githubusercontent.com/xxcriticxx/.pl-host-file/master/hosts.txt",
-    "start_datetime": "2026-12-19T15:18:01.593070",
-    "start_epoch": 1797693481.59307
+    "start_datetime": "2026-12-20T15:29:58.988045",
+    "start_epoch": 1797780598.988045
 }
