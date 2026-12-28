@@ -1,8 +1,8 @@
 {
-    "currently_under_test": true,
+    "currently_under_test": false,
     "days_until_next_test": 2,
-    "end_datetime": "2026-12-26T16:45:09.227125",
-    "end_epoch": 1798303509.227125,
+    "end_datetime": "2026-12-28T19:46:04.996210",
+    "end_epoch": 1798487164.99621,
     "name": "pl-host-file",
     "previous_end_datetime": "2026-12-26T16:45:09.227125",
     "previous_end_epoch": 1798303509.227125,
